@@ -1,17 +1,22 @@
-from final2 import *
+"""Concatenate text1.txt and text2.txt into output.txt and print the result."""
+
+import os
+import sys
+
+from final2 import FileConcatenator
 
 if __name__ == "__main__":
-    file1 = "text1.txt" 
+    file1 = "text1.txt"
     file2 = "text2.txt"
 
     output_file = "output.txt"
     color_choice = "green"
 
     file_list = [file for file in [file1, file2] if os.path.exists(file)]
-    
+
     if not file_list:
         print("this file does not exist. Check the file names.")
-        exit()
+        sys.exit()
     concat = FileConcatenator.from_file_list(output_file, file_list, color=color_choice)
 
     print("\nConcatenation Complete!")

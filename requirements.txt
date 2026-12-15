@@ -1,1 +1,5 @@
-pytest
+# Tools for tests, linting and formatting (the program itself needs only the standard library).
+# Pinned so a new tool release cannot break CI unexpectedly.
+pytest==9.2.0
+pylint==4.2.0
+black==26.12.0

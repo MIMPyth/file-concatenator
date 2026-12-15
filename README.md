@@ -22,15 +22,15 @@ file-concatenator/
 ├── main.py                # Main program that runs the file concatenation
 ├── final2.py              # Core classes and functionality
 ├── test_final2.py         # Unit tests
-├── requirements.txt       # Python dependencies
+├── requirements.txt       # Test, lint and format tools (pinned)
+├── Makefile               # install, lint, format-check, test, run
 ├── text1.txt              # Example input file
 ├── text2.txt              # Example input file
-├── output.txt             # Generated output file
+├── output.txt             # Generated when you run main.py (not committed)
 │
 ├── .github/
 │   └── workflows/
-│       ├── main.yml
-│       └── python-package-conda.yml
+│       └── ci.yml         # GitHub Actions: lint, format check, tests, run
 │
 └── README.md
 ```
@@ -156,18 +156,19 @@ Hello from file 2
 
 #  Running Tests
 
-Unit tests are included to verify functionality.
-
-Run tests using:
+Unit tests in `test_final2.py` cover the logging decorator, colour handling, file concatenation, the line generator, operator overloading and an end-to-end run of `main.py`.
 
 ```bash
-pytest
+pytest -v
 ```
 
-or
+The same checks run on every push and pull request through GitHub Actions (`.github/workflows/ci.yml`). With `make` installed you can run them all locally:
 
 ```bash
-python test_final2.py
+make install       # install pinned tools
+make lint          # pylint
+make format-check  # black --check
+make test          # pytest
 ```
 
 ---
