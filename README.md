@@ -17,7 +17,7 @@ The project demonstrates several **object-oriented programming concepts in Pytho
 #  Project Structure
 
 ```
-finals-main/
+file-concatenator/
 │
 ├── main.py                # Main program that runs the file concatenation
 ├── final2.py              # Core classes and functionality
@@ -110,7 +110,7 @@ This creates a new concatenated file containing both outputs.
 ## 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/file-concatenator.git
+git clone https://github.com/MIMPyth/file-concatenator.git
 ```
 
 ---
@@ -118,7 +118,7 @@ git clone https://github.com/yourusername/file-concatenator.git
 ## 2. Navigate into the folder
 
 ```bash
-cd finals-main
+cd file-concatenator
 ```
 
 ---
